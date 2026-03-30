@@ -1,0 +1,655 @@
+.one{
+  display:flex;
+  align-items: center;
+  justify-content: space-around;
+  
+  
+  position: sticky;
+  top: 0;
+  background-color: white;
+  z-index: 10000;
+  margin-left: 180px;
+  
+  
+
+}
+.back{
+  background-color: white;
+  position: sticky;
+  top: 0;
+  z-index: 10000;
+}
+.navbar{
+  margin-left: 180px;
+  
+}  
+.two a{
+  /* gap: 20; */
+  text-decoration: none;
+  /* margin: 15px; */
+  color: black;
+  
+  
+}
+
+
+/* Center default text */
+.content {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  transition: 0.3s;
+}
+
+/* Hover box (small inner card) */
+.hover-box {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  right: 20px;
+  bottom: 20px;
+
+  background: rgba(0, 0, 0, 0.8);
+  text-align: center;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  opacity: 0;
+  transform: scale(0.8);
+  transition: 0.4s ease;
+}
+
+/* Hover effect */
+.six:hover .hover-box {
+  opacity: 1;
+  transform: scale(1);
+}
+
+/* Hide background text on hover */
+.six:hover .content {
+  opacity: 0;
+}
+
+/* Button */
+.hover-box button {
+  margin-top: 15px;
+  padding: 10px 20px;
+  border: 2px solid white;
+  background: transparent;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.hover-box button:hover {
+  background: white;
+  color: black;
+}
+
+.seven {
+  background-image: url("assets/images/baner-right-image-03.jpg");
+  background-size: cover;
+  background-position: center;
+  height: 300px;
+  width: 400px;
+  margin: 10px;
+  position: relative;
+  overflow: hidden;
+  color: white;
+}
+
+/* Center default text */
+.content {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  transition: 0.3s;
+}
+
+/* Hover box (small inner card) */
+.hover-box {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  right: 20px;
+  bottom: 20px;
+
+  background: rgba(0, 0, 0, 0.8);
+  text-align: center;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  opacity: 0;
+  transform: scale(0.8);
+  transition: 0.4s ease;
+}
+
+/* Hover effect */
+.seven:hover .hover-box {
+  opacity: 1;
+  transform: scale(1);
+}
+
+/* Hide background text on hover */
+.seven:hover .content {
+  opacity: 0;
+}
+
+/* Button */
+.hover-box button {
+  margin-top: 15px;
+  padding: 10px 20px;
+  border: 2px solid white;
+  background: transparent;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.hover-box button:hover {
+  background: white;
+  color: black;
+}
+
+.eight {
+  background-image: url("assets/images/baner-right-image-02.jpg");
+  background-size: cover;
+  background-position: center;
+  height: 300px;
+  width: 400px;
+  margin: 10px;
+  position: relative;
+  overflow: hidden;
+  color: white;
+}
+
+/* Center default text */
+.content {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  transition: 0.3s;
+}
+
+/* Hover box (small inner card) */
+.hover-box {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  right: 20px;
+  bottom: 20px;
+
+  background: rgba(0, 0, 0, 0.8);
+  text-align: center;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  opacity: 0;
+  transform: scale(0.8);
+  transition: 0.4s ease;
+}
+
+/* Hover effect */
+.eight:hover .hover-box {
+  opacity: 1;
+  transform: scale(1);
+}
+
+/* Hide background text on hover */
+.eight:hover .content {
+  opacity: 0;
+}
+
+/* Button */
+.hover-box button {
+  margin-top: 15px;
+  padding: 10px 20px;
+  border: 2px solid white;
+  background: transparent;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.hover-box button:hover {
+  background: white;
+  color: black;
+}
+
+.nine {
+  background-image: url("assets/images/baner-right-image-04.jpg");
+  background-size: cover;
+  background-position: center;
+  height: 300px;
+  width: 400px;
+  margin: 10px;
+  position: relative;
+  overflow: hidden;
+  color: white;
+}
+
+/* Center default text */
+.content {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  transition: 0.3s;
+}
+
+/* Hover box (small inner card) */
+.hover-box {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  right: 20px;
+  bottom: 20px;
+
+  background: rgba(0, 0, 0, 0.8);
+  text-align: center;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  opacity: 0;
+  transform: scale(0.8);
+  transition: 0.4s ease;
+}
+
+/* Hover effect */
+.nine:hover .hover-box {
+  opacity: 1;
+  transform: scale(1);
+}
+
+/* Hide background text on hover */
+.nine:hover .content {
+  opacity: 0;
+}
+
+/* Button */
+.hover-box button {
+  margin-top: 15px;
+  padding: 10px 20px;
+  border: 2px solid white;
+  background: transparent;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.hover-box button:hover {
+  background: white;
+  color: black;
+}
+
+.omk{
+  display: flex;
+  align-items: center;
+  gap:200px;
+  
+}
+/* .ash{
+  display: flex;
+  margin-left: 180px;
+  margin-right: 180px;
+  justify-content:space-around;
+
+  
+ 
+} */
+.border{
+  border-bottom: 3px dotted rgba(238, 230, 230, 0.926);
+  margin: 30px;
+
+}
+.nik{
+  display: flex;
+  margin-left: 180px;
+  margin-right: 180px;
+  justify-content:space-evenly;
+
+ 
+  
+}
+.rohit{
+  height: 600px;
+  width:600px;
+}
+.hardik{
+  height: 300px;
+  width: 300px;
+  align-content: center;
+  text-align: center;
+ 
+
+}
+.you{
+  margin-left: 180px;
+  margin-right: 180px;
+  padding: none;
+
+}
+.hey{
+  display: flex;
+  justify-content: center;
+}
+.last{
+  display: flex;
+ justify-content: space-evenly;
+ margin: 80px;
+}
+.was{
+  display:flex;
+  justify-content: space-evenly;
+  margin: 80px;
+  border-bottom: 2px solid rgba(238, 230, 230, 0.926);
+  
+
+
+ 
+  
+}
+.foot{
+  background-color: rgb(55, 53, 53);
+  color: white;
+  padding: 30px;
+  margin:0px;
+  
+  
+  
+  
+}
+
+
+#arey{
+  font-family: 'Poppins', sans-serif;
+  font-size: 50px;
+  font-weight: 400px;
+
+}
+#babu{
+  font-family: 'Poppins', sans-serif;
+  font-style: italic;
+  font-weight:  300;;
+  
+}
+#button{
+  background-color: transparent;
+  color: white;
+  border: 2px solid white;
+  height: 40px;
+  width: 150px;
+  position: relative ;
+}
+#button:hover{
+  background-color: white;
+  color: black;
+}
+.din{
+  margin-left: 180px;
+
+}
+
+.six:hover{
+  background-color: rgb(78, 73, 73);
+  background-image: url("assets/images/baner-right-image-01.jpg");
+  margin: 20px;
+}
+.ash {
+  display: flex;
+  justify-content: center;
+  margin-top: 50px;
+  margin-left: 180px;
+  margin-right: 180px;
+  justify-content:space-around;
+  
+
+}
+
+/* Image container */
+.wg {
+  position: relative;
+  width: 320px;
+  height: 350px;
+  overflow: hidden;
+}
+
+/* Image */
+.wg img {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+/* Overlay (hidden initially) */
+.overlay {
+  position: absolute;
+  bottom: -100%; /* hidden */
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: none;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: 0.5s ease;
+}
+
+/* Icons */
+.icons i {
+  background: white;
+  padding: 15px;
+  margin: 10px;
+  font-size: 18px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.icons i:hover {
+  background: black;
+  color: white;
+}
+
+/* Hover effect */
+.wg:hover .overlay {
+  bottom: 0; /* comes up */
+}
+.flexx{
+  display: flex;
+}
+.contentens {
+  display: flex;
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  background: white;
+  padding: 10px;
+  text-align: center;
+  justify-content: space-between;
+  
+}
+
+.contentens h3 {
+  margin: 0;
+  font-size: 18px;
+  
+}
+
+.contentens p {
+  margin: 0;
+  color: gray;
+}
+
+.stars {
+  color: black;
+  
+}
+button{
+  height: 40px;
+  width: 160px;
+  background-color: white;
+}
+.para{
+  color:rgb(120, 123, 123);
+}
+#drak{
+  color: rgb(10, 9, 9);
+  font-style: italic;
+  font-weight: 300;
+  margin-left: 30px;
+}
+span{
+  color: rgb(147, 194, 200);
+  transition-duration: 1s;
+}
+#grey{
+  background-color: gainsboro;
+  height: 280px;
+  width: 280px;
+  
+}
+
+#greys{
+  background-color: gainsboro;
+  height: 280px;
+  width: 280px;
+
+}
+
+
+/* select{
+  border: none;
+  background: transparent;
+  outline: none;
+  /* appearance: none;
+  cursor: pointer;
+} */
+/* Navbar layout */
+.navbar {
+  display: flex;
+  list-style: none;
+  gap: 5px;
+  justify-content: space-around;
+  align-items: center;
+  
+  margin-right: 180px;
+}
+
+.navbar li {
+  position: relative;
+}
+
+/* Links */
+.navbar a {
+  text-decoration: none;
+  color: black;
+  font-size: 16px;
+  font-weight: 500;
+  padding: 10px 10px;
+  display: block;
+}
+
+/* Dropdown hidden */
+.submenu {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background: white;
+  list-style: none;
+  padding: 10px 0;
+  width: 200px;
+  /* display: none; */
+  box-shadow: 0 5px 10px rgba(0,0,0,0.1);
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(15px);
+  transition: 0.3s ease;
+  z-index: 1000;
+}
+
+
+
+/* Dropdown items */
+.submenu li {
+  padding: 10px 20px;
+}
+.submenu li a{
+  padding: 5px 0;
+  font-size: 14px;
+}
+
+.submenu li:hover {
+  background: #f5f5f5;
+}
+
+/* Arrow only for dropdown items */
+.dropdown > a::after {
+  content: " ▼";
+  font-size: 12px;
+}
+
+
+.dropdown:hover .submenu {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+ul li a:hover{
+  color: grey;
+}
+.extras{
+  height:600px;
+  width: 100%;
+  background-image: url("assets/images/products-page-heading.jpg");
+  background-size: cover;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  align-content: center;
+  
+  color: white;
+  
+}
+.ifra{
+  display: flex;
+  justify-content: center;
+  gap:20px;
+  color: rgb(147, 194, 200);
+  transition-duration: 1s;
+  
+}
+#pres{
+  justify-content: center;
+  margin-left: 450px;
+
+}
+.ifra:hover{
+  color: rgb(245, 70, 70);
+}
+span:hover{
+  color: rgb(245, 70, 70);
+}
+button:hover{
+  background-color: black;
+  color: white;
+}

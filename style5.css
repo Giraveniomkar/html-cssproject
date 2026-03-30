@@ -1,0 +1,179 @@
+.one{
+    display:flex;
+    align-items: center;
+    justify-content: space-around;
+    position: sticky;
+    top: 0;
+    background-color: white;
+    z-index: 10000;
+    padding: 0 40px;
+  
+  }
+  .back{
+    background-color: white;
+    position: sticky;
+    top: 0;
+    z-index: 10000;
+  }
+  .navbar{
+   padding: 0 40px;
+    
+  }  
+  .two a{
+    /* gap: 20; */
+    text-decoration: none;
+    /* margin: 15px; */
+    color: black;
+  }
+  .foot{
+    background-color: rgb(55, 53, 53);
+    color: white;
+    padding: 30px;
+    margin:0px;
+  }
+  .navbar {
+    display: flex;
+    list-style: none;
+    gap: 5px;
+    justify-content: space-around;
+    align-items: center;
+    padding: 0 40px;
+    
+  }
+  .navbar li {
+    position: relative;
+  }
+  /* Links */
+  .navbar a {
+    text-decoration: none;
+    color: black;
+    font-size: 16px;
+    font-weight: 500;
+    padding: 10px 10px;
+    display: block;
+  }
+  /* Dropdown hidden */
+  .submenu {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background: white;
+    list-style: none;
+    padding: 10px 0;
+    width: 200px;
+    /* display: none; */
+    box-shadow: 0 5px 10px rgba(0,0,0,0.1);
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(15px);
+    transition: 0.3s ease;
+    z-index: 1000;
+  }
+  /* Dropdown items */
+  .submenu li {
+    padding: 10px 20px;
+  }
+  .submenu li a{
+    padding: 5px 0;
+    font-size: 14px;
+  }
+  
+  .submenu li:hover {
+    background: #f5f5f5;
+  }
+  
+  /* Arrow only for dropdown items */
+  .dropdown > a::after {
+    content: " ▼";
+    font-size: 12px;
+  }
+  .dropdown:hover .submenu {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+  }
+  ul li a:hover{
+    color: grey;
+  }
+  .extras{
+    height:600px;
+    width: 100%;
+    background-image: url("assets/images/about-us-page-heading.jpg");
+    background-size: cover;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    align-content: center;
+    
+    color: white;
+    
+  }
+  .ifra{
+    display: flex;
+    justify-content: center;
+    gap:20px;
+    color: rgb(147, 194, 200);
+    transition-duration: 1s;
+    
+  }
+  #pres{
+    justify-content: center;
+    margin-left: 450px;
+  
+  }
+  .ifra:hover{
+    color: rgb(245, 70, 70);
+  }
+  span:hover{
+    color: rgb(245, 70, 70);
+  }
+  button:hover{
+    background-color: black;
+    color: white;
+  }
+ .about{
+  display: flex;
+  margin: 20px;
+  
+  justify-content: space-evenly;
+ }
+ .para{
+  color:rgb(120, 123, 123);
+}
+#drak{
+  color: black;
+  font-style: italic;
+  font-weight: 300;
+  margin-left: 30px;
+}
+.divv{
+  display: flex;
+  /* justify-content: space-around; */
+  text-align: center;
+  justify-content: center;
+  
+  
+}
+.child{
+  background-color:white;
+  padding: 20px;
+  margin: 20px;
+  
+}
+.was{
+  display: flex;
+  margin-left: 160px;
+}
+.last{
+  display: flex;
+ justify-content: space-evenly;
+ margin: 80px;
+}
+.border{
+  border-bottom: 3px dotted rgba(238, 230, 230, 0.926);
+  margin: 30px;
+
+}
+body{
+  background-color: rgb(247, 245, 245);
+}
